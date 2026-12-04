@@ -26,4 +26,4 @@
 Ready to start testing your arbitrage strategies locally? Head over to the releases page to download the latest version of the simulator and access the binaries.
 
 👉 **[Download from Releases](../../releases)**
-         
+          
